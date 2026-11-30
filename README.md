@@ -15,7 +15,7 @@
 test it with real people, and build it in code.
 
 - 🎓 Software Engineering student at VIA University College, graduating in **January 2027**
-- 💻 I build web applications with **Angular, React, TypeScript and .NET**
+- 💻 I build web applications with **Angular, React, Next.js, TypeScript and .NET**
 - 🔍 I start by understanding how people actually use a system, and **test with real users**
 - 🚇 Currently building a project portal for **Metroselskabet** (Copenhagen Metro) in my bachelor project
 - 📅 Available for frontend, full-stack and UX/UI roles from **February 2027**
@@ -52,8 +52,8 @@ My personal portfolio, designed and built from scratch, mobile first, with dark 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue" title="Vue" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blazor/blazor-original.svg" alt="Blazor" title="Blazor" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"/>
