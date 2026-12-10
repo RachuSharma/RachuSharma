@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rachana Sharma</h1>
-<h3 align="center">💻 Frontend Developer &amp; UX/UI Designer | Software Engineering, VIA University College, Denmark</h3>
+<h3 align="center">💻 Full-Stack Developer · Frontend &amp; UX/UI focus | Software Engineering, VIA University College, Horsens, Denmark</h3>
 
 <p align="center">
   <a href="https://rachusharma.github.io/Portfolio/"><b>Portfolio</b></a> ·
@@ -11,14 +11,14 @@
 
 ## 👩‍💻 About Me
 
-**A frontend developer who designs with users in mind.** I dig into the problem, design a clear solution,
-test it with real people, and build it in code.
+**A full-stack developer who designs with users in mind.** I build web apps from end to end, from the API
+and database to the screens people use. My focus is the frontend, and I test my designs with real people.
 
 - 🎓 Software Engineering student at VIA University College, graduating in **January 2027**
-- 💻 I build web applications with **Angular, React, Next.js, TypeScript and .NET**
+- 💻 I work across the stack with **Angular, React, Next.js and TypeScript** on the frontend and **C#/.NET and Java** on the backend
 - 🔍 I start by understanding how people actually use a system, and **test with real users**
 - 🚇 Currently building a project portal for **Metroselskabet** (Copenhagen Metro) in my bachelor project
-- 📅 Available for frontend, full-stack and UX/UI roles from **February 2027**
+- 📅 Available for full-stack and frontend roles in Denmark from **February 2027**
 
 ---
 
@@ -40,7 +40,7 @@ then built it in HTML, CSS and JavaScript.
 [Read the case study](https://rachusharma.github.io/Portfolio/assets/docs/WedPlan-UX-case-study.pdf)
 
 ### [Portfolio](https://github.com/RachuSharma/Portfolio) · [Visit](https://rachusharma.github.io/Portfolio/)
-My personal portfolio, designed and built from scratch, mobile first, with dark mode.
+My personal portfolio, designed and built from scratch with **Next.js, TypeScript and CSS Modules**. Mobile first, with light and dark themes, deployed to GitHub Pages with GitHub Actions.
 
 ---
 
@@ -76,7 +76,7 @@ Pinia · Responsive design · ArcGIS maps
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/>
 </p>
 
-Express · REST APIs · GraphQL (Apollo) · WebSockets · SQL
+ASP.NET Web API · Entity Framework Core · Express · REST APIs · GraphQL (Apollo) · gRPC · WebSockets · SignalR · RabbitMQ · SQL
 
 ### 🎨 UX/UI Design
 Problem discovery · Requirements gathering · User interviews · Personas · Usability testing (think-aloud) ·
@@ -98,7 +98,7 @@ Accessibility basics
 Power BI · SAP ERP · ABAP
 
 ### 🤝 Ways of Working
-Agile Scrum · OOP · Functional programming · MVVM · Unit testing · CI/CD · Code review through pull requests
+Agile Scrum · OOP · Functional programming · MVVM · Three-tier architecture · Repository pattern · Unit testing · CI/CD · Code review through pull requests
 
 ---
 
@@ -112,7 +112,7 @@ and helped with API integration and deployment on Cloudflare.
 
 ## 📚 Currently Learning
 
-- 🧱 Full-stack development with **ASP.NET Core** and **PostgreSQL**
+- 🧱 Deeper backend work with **ASP.NET Core**, **Entity Framework Core** and **PostgreSQL**
 - 🧭 Accessibility and design systems for consistent, inclusive interfaces
 
 ---
